@@ -1,5 +1,5 @@
 Welcome to the Leetcode wiki!
-``` haxe
+``` java
 class Main
 {
   static function main()
