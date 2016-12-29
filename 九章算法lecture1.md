@@ -1,4 +1,4 @@
-[**VIDEO LINK**](https://www.youtube.com/watch?v=F5ZjoklkcqU&list=PLjGc2sH_G9pvBQTKVENVYr3lIIE0fYk4I&index=1)
+[**VIDEO LINK**](https://www.youtube.com/watch?v=F5ZjoklkcqU&list=PLjGc2sH_G9pvBQTKVENVYr3lIIE0fYk4I&index=1)  
 ### Implement strStr  
 > **Function**: return the position of the first occurrence of the string target in string source, 
 OR return -1 if the target is not part of the source.  
@@ -63,7 +63,7 @@ public class Solution {
     }
     /**
      * Returns subsets of the given array, based on the initial empty list, given array and the initial position.
-     * @param result return the result which the type is List<List<Integer>.
+     * @param result return the result which is a list of lists.
      * @param list the initial list.
      * @param nums given array.
      * @param pos the initial position which used to find subsets of the given string.
@@ -107,7 +107,7 @@ public class Solution {
     }
     /**
      * Returns subsets of the given array, based on the initial empty list, given array and the initial position.
-     * @param result return the result which the type is List<List<Integer>.
+     * @param result return the result which is a list of lists.
      * @param list the initial list.
      * @param nums given array.
      * @param pos the initial position which used to find subsets of the given string.
