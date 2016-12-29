@@ -1,5 +1,5 @@
 [**VIDEO LINK**](https://www.youtube.com/watch?v=F5ZjoklkcqU&list=PLjGc2sH_G9pvBQTKVENVYr3lIIE0fYk4I&index=1)  
-![GitHub](https://avatars2.githubusercontent.com/u/3265208?v=3&s=100 "GitHub,Social Coding")
+![GitHub](https://github.com/guollong/Leetcode/blob/master/images/logo.png "logo")
 ### Implement strStr  
 > **Function**: return the position of the first occurrence of the string target in string source, 
 OR return -1 if the target is not part of the source.  
@@ -38,7 +38,7 @@ class Solution {
 ```
   
 ### Interview preparation:  
-<img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="250" height="100" />  
+![GitHub](https://github.com/guollong/Leetcode/blob/master/images/interview.png "interview")   
 
 ### subset1: distinct integers  
 > **Function**: Given a set of distinct integers, return all possible subsets.  
@@ -46,7 +46,7 @@ class Solution {
 Input: S = [1,2,3]  
 Output: [ [], [1], [1,2], [1,2,3], [1,3], [2], [2,3], [3] ]  
 > **Solution analysis**: Permutations: recursive tree.  
-<img src="https://github.com/guollong/Leetcode/blob/master/images/subset1.png" alt="subset" title="subset1" width="300" height="130" />  
+![GitHub](https://github.com/guollong/Leetcode/blob/master/images/subset1.png "subset1")   
   
 ``` java
 public class Solution {
@@ -93,7 +93,7 @@ Input: S = [1,2,2]
 Output: [ [1], [1,2], [1,2,2], [2], [2,2], [] ]  
 > **Solution analysis**: Permutations: recursive tree   
 > Firstly sort the given array and then jump some loops which could cause duplicate.  
-<img src="https://github.com/guollong/Leetcode/blob/master/images/subset2.png" alt="subset2" title="subset2" width="300" height="150" />   
+![GitHub](https://github.com/guollong/Leetcode/blob/master/images/subset2.png "subset2")   
 
 ``` java
 public class Solution {
@@ -137,4 +137,4 @@ public class Solution {
 ``` 
 
 ### subset Extension problems  
-<img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="550" height="200" /> 
+![GitHub](https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png "subsetExtension")   
