@@ -1,7 +1,6 @@
 
  
-> **Notes**: typical string split algorithm: KMP(NOT take into consideration)  
-> **Solution**: two layers loop(loop times of the outer loop: source.length - target.length + 1)  
+
 
 ``` java
 class Solution {
