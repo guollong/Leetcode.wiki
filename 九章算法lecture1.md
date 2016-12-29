@@ -2,36 +2,6 @@
  
 
 
-``` java
-class Solution {
-    /**
-     * Returns an index to the first occurrence of target in source,
-     * or -1  if the target is not part of the source.
-     * @param source string to be scanned.
-     * @param target string containing the sequence of characters to match.
-     */
-    public int strStr(String source, String target) {
-        //validation.
-        if (source == null || target == null) {
-            return -1;
-        }
-        int j = 0;
-        int sourceLength = source.length();
-        int targetLength = target.length();
-        for (int i = 0; i < sourceLength - targetLength + 1; i++) {
-            for (j = 0; j < targetLength; j++) {
-                if (source.charAt(i + j) != target.charAt(j)) {
-                    break;
-                }
-            }
-            if (j == target.length()) {
-                return i;
-            }
-        }
-        return -1;
-    }
-}
-```
   
 ### Interview preparation:  
 ![interview](https://github.com/guollong/Leetcode/blob/master/images/interview.png "interview")   
