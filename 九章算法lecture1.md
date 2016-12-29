@@ -4,7 +4,7 @@
 OR return -1 if the target is not part of the source.  
 > **Notes**: typical string split algorithm: KMP(NOT take into consideration)  
 > **Solution**: two layers loop(loop times of the outer loop: source.length - target.length + 1)  
-
+  
 ``` java
 class Solution {
     /**
@@ -35,9 +35,9 @@ class Solution {
     }
 }
 ```
-
-### Interview preparation:    
-<img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="250" height="100" />    
+  
+### Interview preparation:  
+<img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="250" height="100" />  
 
 ### subset1: distinct integers  
 > **Function**: Given a set of distinct integers, return all possible subsets.  
@@ -46,7 +46,7 @@ Input: S = [1,2,3]
 Output: [ [], [1], [1,2], [1,2,3], [1,3], [2], [2,3], [3] ]  
 > **Solution analysis**: Permutations: recursive tree.  
 <img src="https://github.com/guollong/Leetcode/blob/master/images/subset1.png" alt="subset" title="subset1" width="300" height="130" />  
-
+  
 ``` java
 public class Solution {
     /**
