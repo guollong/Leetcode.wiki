@@ -135,5 +135,5 @@ public class Solution {
 }
 ``` 
 
-### subset Extension problems
+### subset Extension problems  
 <img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="550" height="200" /> 
