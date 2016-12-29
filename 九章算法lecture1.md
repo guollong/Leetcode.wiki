@@ -104,7 +104,6 @@ public class Solution {
     public List<List<Integer>> subsets(int[] nums) {
         List<List<Integer>> result = new ArrayList<>();
         Arrays.sort(nums);
-
         // start from an empty list.
         List<Integer> initialList = new ArrayList<>();
         return subsetHelper(result, initialList, nums, 0);
