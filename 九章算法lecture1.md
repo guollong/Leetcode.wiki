@@ -36,7 +36,7 @@ class Solution {
 }
 ```
 
-### Interview preparation：  
+### Interview preparation:    
 <img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="250" height="100" />    
 
 ### subset1: distinct integers  
