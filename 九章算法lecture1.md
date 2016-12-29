@@ -69,8 +69,8 @@ public class Solution {
      * @param nums given array.
      * @param pos the initial position which used to find subsets of the given string.
      */
-    private List<List<Integer>> subsetHelper(List<List<Integer>> result, List<Integer> list,
-                                             int[] nums, int pos){
+    private List<List<Integer>> subsetHelper(List<List<Integer>> result, 
+                                List<Integer> list, int[] nums, int pos){
         // use loop time to limit recursive time.
         result.add(new ArrayList<Integer>(list));
         for (int i = pos; i < nums.length; i++) {
@@ -116,8 +116,8 @@ public class Solution {
      * @param nums given array.
      * @param pos the initial position which used to find subsets of the given string.
      */
-    private List<List<Integer>> subsetHelper(List<List<Integer>> result, List<Integer> list, 
-                                             int[] nums, int pos){
+    private List<List<Integer>> subsetHelper(List<List<Integer>> result, 
+                                List<Integer> list, int[] nums, int pos){
         // use loop time to limit recursive time.
         result.add(new ArrayList<Integer>(list));
         for (int i = pos; i < nums.length; i++) {
