@@ -38,7 +38,9 @@ class Solution {
 
 ### 面试准备方法：  
 > 白纸上限时写一次后，再提交测试。  
-> 刷题时注意归类总结，并总结模版。
+> 刷题时注意归类总结，并总结模版。  
+> focus在提高刷题速度上。  
+> 以middle题目为主。  
 
 ### subset1: distinct integers  
 > **Function**: Given a set of distinct integers, return all possible subsets.  
@@ -130,3 +132,6 @@ public class Solution {
     }
 }
 ``` 
+
+### subset Extension problems
+<img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="550" height="200" /> 
