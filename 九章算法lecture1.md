@@ -1,8 +1,9 @@
+[**VIDEO LINK**](https://www.youtube.com/watch?v=F5ZjoklkcqU&list=PLjGc2sH_G9pvBQTKVENVYr3lIIE0fYk4I&index=1)
 ### Implement strStr  
 > **Function**: return the position of the first occurrence of the string target in string source, 
 OR return -1 if the target is not part of the source.  
-> **Notes**: 典型字符串分割算法：KMP(一般情况下不考虑使用)  
-> **Solution**: 两层循环(外循环次数为source.length - target.length + 1)  
+> **Notes**: typical string split algorithm：KMP(NOT take into consideration)  
+> **Solution**: two layers loop(loop times of the outer loop: source.length - target.length + 1)  
 
 ``` java
 class Solution {
@@ -35,18 +36,15 @@ class Solution {
 }
 ```
 
-### 面试准备方法：  
-> 白纸上限时写一次后，再提交测试。  
-> 刷题时注意归类总结，并总结模版。  
-> focus在提高刷题速度上。  
-> 以middle题目为主。  
+### Interview preparation：  
+<img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="400" height="250" />    
 
 ### subset1: distinct integers  
 > **Function**: Given a set of distinct integers, return all possible subsets.  
 > **Example**:  
 Input: S = [1,2,3]  
 Output: [ [], [1], [1,2], [1,2,3], [1,3], [2], [2,3], [3] ]  
-> **Solution analysis**: Permutations（组合问题）:递归树  
+> **Solution analysis**: Permutations: recursive tree.  
 <img src="https://github.com/guollong/Leetcode/blob/master/images/subset1.png" alt="subset" title="subset1" width="300" height="150" />  
 
 ``` java
@@ -89,7 +87,7 @@ public class Solution {
 > **Example**:  
 Input: S = [1,2,2]  
 Output: [ [1], [1,2], [1,2,2], [2], [2,2], [] ]  
-> **Solution analysis**: Permutations（组合问题）:递归树  
+> **Solution analysis**: Permutations: recursive tree   
 > Firstly sort the given array and then jump some loops which could cause duplicate.  
 <img src="https://github.com/guollong/Leetcode/blob/master/images/subset2.png" alt="subset2" title="subset2" width="300" height="150" />   
 
@@ -133,4 +131,4 @@ public class Solution {
 ``` 
 
 ### subset Extension problems
-<img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="550" height="200" /> 
+<img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="400" height="100" /> 
