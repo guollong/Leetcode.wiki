@@ -37,7 +37,7 @@ class Solution {
 ```
 
 ### Interview preparation：  
-<img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="400" height="250" />    
+<img src="https://github.com/guollong/Leetcode/blob/master/images/interview.png" alt="interview" title="interview" width="250" height="100" />    
 
 ### subset1: distinct integers  
 > **Function**: Given a set of distinct integers, return all possible subsets.  
@@ -45,7 +45,7 @@ class Solution {
 Input: S = [1,2,3]  
 Output: [ [], [1], [1,2], [1,2,3], [1,3], [2], [2,3], [3] ]  
 > **Solution analysis**: Permutations: recursive tree.  
-<img src="https://github.com/guollong/Leetcode/blob/master/images/subset1.png" alt="subset" title="subset1" width="300" height="150" />  
+<img src="https://github.com/guollong/Leetcode/blob/master/images/subset1.png" alt="subset" title="subset1" width="300" height="130" />  
 
 ``` java
 public class Solution {
@@ -131,4 +131,4 @@ public class Solution {
 ``` 
 
 ### subset Extension problems
-<img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="400" height="100" /> 
+<img src="https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png" alt="subsetExtension" title="subsetExtension" width="550" height="200" /> 
