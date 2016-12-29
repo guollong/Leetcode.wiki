@@ -1,6 +1,4 @@
-![logo](https://github.com/guollong/Leetcode/blob/master/images/logo.png "logo")  
-# **Lecture1**  
-### Implement strStr  
+
 > **Function**: return the position of the first occurrence of the string target in string source, 
 OR return -1 if the target is not part of the source.  
 > **Notes**: typical string split algorithm: KMP(NOT take into consideration)  
