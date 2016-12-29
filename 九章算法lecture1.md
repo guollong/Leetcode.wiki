@@ -62,13 +62,15 @@ public class Solution {
         return subsetHelper(result, initialList, nums, 0);
     }
     /**
-     * Returns subsets of the given array, based on the initial empty list, given array and the initial position.
+     * Returns subsets of the given array, based on the initial empty list, 
+     * given array and the initial position.
      * @param result return the result which is a list of lists.
      * @param list the initial list.
      * @param nums given array.
      * @param pos the initial position which used to find subsets of the given string.
      */
-    private List<List<Integer>> subsetHelper(List<List<Integer>> result, List<Integer> list, int[] nums, int pos){
+    private List<List<Integer>> subsetHelper(List<List<Integer>> result, List<Integer> list,
+                                             int[] nums, int pos){
         // use loop time to limit recursive time.
         result.add(new ArrayList<Integer>(list));
         for (int i = pos; i < nums.length; i++) {
@@ -83,7 +85,8 @@ public class Solution {
 ```
 
 ### subset2: duplicate integers  
-> **Function**: Given a collection of integers that might contain duplicates, nums, return all possible subsets.  
+> **Function**: Given a collection of integers that might contain duplicates, nums,
+>  return all possible subsets.  
 > **Example**:  
 Input: S = [1,2,2]  
 Output: [ [1], [1,2], [1,2,2], [2], [2,2], [] ]  
@@ -106,13 +109,15 @@ public class Solution {
         return subsetHelper(result, initialList, nums, 0);
     }
     /**
-     * Returns subsets of the given array, based on the initial empty list, given array and the initial position.
+     * Returns subsets of the given array, based on the initial empty list, 
+     * given array and the initial position.
      * @param result return the result which is a list of lists.
      * @param list the initial list.
      * @param nums given array.
      * @param pos the initial position which used to find subsets of the given string.
      */
-    private List<List<Integer>> subsetHelper(List<List<Integer>> result, List<Integer> list, int[] nums, int pos){
+    private List<List<Integer>> subsetHelper(List<List<Integer>> result, List<Integer> list, 
+                                             int[] nums, int pos){
         // use loop time to limit recursive time.
         result.add(new ArrayList<Integer>(list));
         for (int i = pos; i < nums.length; i++) {
