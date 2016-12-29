@@ -1,4 +1,5 @@
 [**VIDEO LINK**](https://www.youtube.com/watch?v=F5ZjoklkcqU&list=PLjGc2sH_G9pvBQTKVENVYr3lIIE0fYk4I&index=1)  
+![GitHub](https://avatars2.githubusercontent.com/u/3265208?v=3&s=100 "GitHub,Social Coding")
 ### Implement strStr  
 > **Function**: return the position of the first occurrence of the string target in string source, 
 OR return -1 if the target is not part of the source.  
