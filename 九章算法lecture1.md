@@ -1,4 +1,4 @@
-![logo](https://github.com/guollong/Leetcode/blob/master/images/logo.png "logo")  
+
 # **Lecture1**  
 ### Implement strStr  
 > **Function**: return the position of the first occurrence of the string target in string source, 
