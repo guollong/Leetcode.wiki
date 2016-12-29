@@ -38,7 +38,7 @@ class Solution {
 ```
   
 ### Interview preparation:  
-![interview](https://github.com/guollong/Leetcode/blob/master/images/interview.png "interview")   
+ 
 
 ### subset1: distinct integers  
 > **Function**: Given a set of distinct integers, return all possible subsets.  
@@ -46,7 +46,7 @@ class Solution {
 Input: S = [1,2,3]  
 Output: [ [], [1], [1,2], [1,2,3], [1,3], [2], [2,3], [3] ]  
 > **Solution analysis**: Permutations: recursive tree.  
-![subset1](https://github.com/guollong/Leetcode/blob/master/images/subset1.png "subset1")   
+
   
 ``` java
 public class Solution {
@@ -93,7 +93,7 @@ Input: S = [1,2,2]
 Output: [ [1], [1,2], [1,2,2], [2], [2,2], [] ]  
 > **Solution analysis**: Permutations: recursive tree   
 > Firstly sort the given array and then jump some loops which could cause duplicate.  
-![subset2](https://github.com/guollong/Leetcode/blob/master/images/subset2.png "subset2")   
+
 
 ``` java
 public class Solution {
@@ -137,4 +137,5 @@ public class Solution {
 ``` 
 
 ### subset Extension problems  
-![GitHub](https://github.com/guollong/Leetcode/blob/master/images/subsetExtension.png "subsetExtension")   
+
+
